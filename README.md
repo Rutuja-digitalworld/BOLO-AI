@@ -1,5 +1,5 @@
 
-# BOLO AI – Reliable AI Voice Agent & Observability Platform
+# BOLO AI – Reliable AI Voice Agent & Observability Platform - BY TEAM ECHOX :BHUMI PAWAR , SHIVAM GITE , RUTUJA KADAM  
 
 **An intelligent, real-time AI voice assistant powered by Google Gemini, designed to understand natural conversations and perform useful actions.**
 
