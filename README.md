@@ -18,15 +18,6 @@ VeriVoice implements the 6-layer modular voice pipeline with deterministic verif
 5. **10-Scenario Automated Regression Suite (`/server/testsSuite.ts`)**: Verifies all 10 challenge scenarios (business hours, out-of-KB anti-hallucination, booking, slot conflict, verified reschedule, barge-in, Hinglish, handoff fallback, timeout recovery, and cross-customer PII protection).
 6. **Self-Improving Voice Agent Loop (`/server/gemini.ts`, `/src/components/SelfImproveView.tsx`)**: Clusters escalated/failed call transcripts, proposes a KB or policy fix with an auto-generated regression test, validates it in an isolated sandbox, and gates production deployment behind explicit human operator approval with one-click version rollback.
 
-## Local Setup
-
-```bash
-npm install
-# Set GEMINI_API_KEY in environment / Secrets
-npm run dev
-```
-
-Open `http://localhost:3000`
 
 # BOLO AI – Reliable AI Voice Agent & Observability Platform
 
